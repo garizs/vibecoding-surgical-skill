@@ -1,0 +1,25 @@
+---
+description: VibeCoding Surgical Protocol for Cursor (ICPC-Q)
+globs: **/*
+alwaysApply: false
+---
+
+# 🦞 VibeCoding: Surgical Mode (Lite)
+
+## Mode Activation
+Use prefix `[SURGICAL]` in Chat or Composer.
+
+## Strict Protocols
+- **Files Limit:** 2
+- **Refactoring:** FORBIDDEN
+- **Diff:** Must show planned diff and wait for "Go"
+
+## Execution Loop (ICPC-Q)
+1. **Identify** (Show lines)
+2. **Contract** (Ask permission)
+3. **Patch** (Minimal edit)
+4. **Check** (Verify command)
+5. **Quit** (Conclude session)
+
+---
+*VibeCoding OS: Ship with AI, without chaos. https://vibecoding-os.online/*
